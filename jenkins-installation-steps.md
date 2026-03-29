@@ -1,6 +1,6 @@
-Here is your content converted into clean **Markdown (.md) format**:
+Here’s your updated **Markdown (.md) file** with the new step added:
 
-````markdown
+````markdown id="8a91f4"
 # Jenkins Installation on Linux
 
 ## Prerequisite: Install Java
@@ -49,6 +49,16 @@ sudo apt install jenkins
 
 ---
 
+## Enable Jenkins at Boot
+
+You can enable the Jenkins service to start automatically at system boot:
+
+```bash
+sudo systemctl enable jenkins
+```
+
+---
+
 ## Verify Jenkins Service Status
 
 You can check the status of the Jenkins service using:
@@ -59,4 +69,7 @@ sudo systemctl status jenkins
 
 ```
 
+---
 
+If you want, I can also add **steps to access Jenkins in browser (port 8080 + initial admin password)** to complete your notes.
+```
