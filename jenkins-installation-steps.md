@@ -67,9 +67,4 @@ You can check the status of the Jenkins service using:
 sudo systemctl status jenkins
 ```
 
-```
 
----
-
-If you want, I can also add **steps to access Jenkins in browser (port 8080 + initial admin password)** to complete your notes.
-```
